@@ -25,7 +25,7 @@
 Check out my desktop-like online portfolio here: [**gersigno.dev**](https://gersigno.dev/)
 
 # ⛳️ Reach me
-📧 Contact me via email: [**contact.gersigno@gmail.com**](mailto:contact.gersigno@gmail.com)
+📧 Contact me via email: [**gersigno@proton.me**](mailto:gersigno@proton.me)
 
 # 🧠 Teck-stack
 <table align="center" width="100%">
